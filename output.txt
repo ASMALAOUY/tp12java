@@ -1,0 +1,4 @@
+Bonjour
+Ceci est un test
+Voici une 3e ligne
+Nombre total de lignes copiées : 3
